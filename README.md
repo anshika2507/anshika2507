@@ -3,32 +3,6 @@ Full Stack Developer | Tech Enthusiast
 
 I enjoy building modern, scalable, and user-friendly web applications. My focus is on solving real-world problems through clean code, full-stack development, and continuous learning.
 
-🚀 Tech Stack
-
-LANGUAGES:
-JavaScript
-TypeScript
-HTML5
-CSS3
-SQL 
-
-FRONTEND:
-React
-Redux
-Tailwind CSS
-Bootstrap
-
-BACKEND:
-Node.js
-Express.js
-Database
-MongoDB
-MySQL
-
-TOOLS:
-Git
-GitHub
-VS Code
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/anshikadwivedi25) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:danshika960@gmail.com) 
