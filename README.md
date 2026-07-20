@@ -1,4 +1,28 @@
-
+Hi 👋 I'm Anshika Dwivedi.
+Full Stack Developer | Tech Enthusiast
+I enjoy building modern, scalable, and user-friendly web applications. My focus is on solving real-world problems through clean code, full-stack development, and continuous learning.
+🚀 Tech Stack
+Languages
+JavaScript
+TypeScript
+HTML5
+CSS3
+SQL
+Frontend
+React
+Redux
+Tailwind CSS
+Bootstrap
+Backend
+Node.js
+Express.js
+Database
+MongoDB
+MySQL
+Tools
+Git
+GitHub
+VS Code
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/anshikadwivedi25) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:danshika960@gmail.com) 
 
